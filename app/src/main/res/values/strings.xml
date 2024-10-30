@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Tutorial-Android</string>
+    <string name="my_name"> Chan Dara</string>
+    <string name="main_activity">Main Activity</string>
+    <string name="hello_world">Hello world</string>
+</resources>
