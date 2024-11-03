@@ -17,7 +17,7 @@
         android:layout_marginTop="300dp"
         android:gravity="center"
         android:text="Main Activity"
-        android:textColor="@color/blue_gray"
+        android:textColor="@color/gold"
         android:textSize="30sp"
         android:textStyle="bold"
         app:layout_constraintBottom_toBottomOf="parent"
