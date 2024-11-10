@@ -8,4 +8,14 @@
     <color name="gold"> #EB8317</color>
     <color name="blue_gray">#10375C</color>
 
+
+    <color name="primary">#0B5ED7</color>
+    <color name="secondary">#5C636A</color>
+    <color name="success">#157347</color>
+    <color name="danger">#BB2D3B</color>
+    <color name="warning">#FFCA2C</color>
+    <color name="info">#31D2F2</color>
+    <color name="light">#F9FAFB</color>
+    <color name="dark">#1C1F23</color>
+
 </resources>
