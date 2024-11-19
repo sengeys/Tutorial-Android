@@ -13,6 +13,10 @@
         android:theme="@style/Theme.TutorialAndroid"
         tools:targetApi="31">
         <activity
+
+            android:name=".SixActivity"
+            android:exported="false" />
+        <activity
             android:name=".FiveActivity"
             android:exported="false" />
         <activity
@@ -28,8 +32,7 @@
             android:name=".MainActivity"
             android:exported="false" />
         <activity
-
-            android:name=".SixActivity"
+            android:name=".SevenActivity"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />

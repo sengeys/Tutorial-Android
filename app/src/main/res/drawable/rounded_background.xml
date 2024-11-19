@@ -4,12 +4,12 @@
     >
 
     <!--    set-->
-    <corners android:radius="10dp"/>
+    <corners android:radius="4dp"/>
 
     <!-- Define the background color -->
     <solid android:color="@color/white"/>
 
     <!-- Optonally, add a border -->
     <stroke android:width="2dp"
-        android:color="@color/white"/>
+        android:color="#eeeeee"/>
 </shape>
